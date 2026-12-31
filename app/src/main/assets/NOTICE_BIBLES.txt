@@ -1,0 +1,31 @@
+PerseeBible — traductions bibliques intégrées (hors ligne)
+
+1. Louis Segond 1910 (LSG1910)
+   Source : eBible.org — https://ebible.org/find/details.php?id=fraLSG
+   Licence : Domaine public (public domain).
+
+2. Bible J.N. Darby (JND)
+   Source : eBible.org — https://ebible.org/find/details.php?id=frajnd
+   Licence : Domaine public (public domain).
+
+3. Bible David Martin 1744 (MARTIN1744)
+   Source : github.com/scrollmapper/bible_databases — formats/json/FreBDM1744.json
+   Licence : Domaine public (public domain).
+
+4. Bible Ostervald (OSTERVALD)
+   Source : eBible.org — https://ebible.org/find/details.php?id=fra_fob
+   Licence : Domaine public (public domain).
+
+5. Bible Augustin Crampon 1923 (CRAMPON1923)
+   Source : github.com/scrollmapper/bible_databases — formats/json/FreCrampon.json
+   Licence : Domaine public (public domain). Canon catholique (73 livres).
+
+6. Sainte Bible libre pour le monde (SBL)
+   Source : eBible.org — https://ebible.org/find/details.php?id=frasbl
+   Licence : Domaine public (public domain).
+
+7. Bible Perret-Gentil et Rilliet (PGR)
+   Source : github.com/scrollmapper/bible_databases — formats/json/FrePGR.json
+   Licence : Domaine public (public domain).
+
+Les textes sont convertis en base SQLite locale pour une lecture 100 % hors ligne.
